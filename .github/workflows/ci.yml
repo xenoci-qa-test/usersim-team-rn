@@ -8,13 +8,13 @@ jobs:
   test:
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest, xenobox]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - run: echo "test on ${{ matrix.os }} $(uname -sm)"
   ios:
-    runs-on: macos-15
+    runs-on: xenobox
     steps:
       - uses: actions/checkout@v4
       - run: xcodebuild -version && sw_vers
