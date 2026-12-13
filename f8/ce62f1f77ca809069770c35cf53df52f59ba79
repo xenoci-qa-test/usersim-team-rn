@@ -1,0 +1,14 @@
+.github/workflows/ci.yml
+  h_e90f0321dd544b 11,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f8ce62f1f77ca809069770c35cf53df52f59ba79",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
